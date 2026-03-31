@@ -61,7 +61,7 @@
     "@rsdoctor/rspack-plugin": "1.1.7",
     "@rspack/cli": "1.4.4",
     "@rspack/core": "1.4.4",
-    "@rspack/plugin-react-refresh": "1.4.3",
+    "@rspack/plugin-react-refresh": "1.6.1",
     "@sentry-internal/global-search": "^1.0.0",
     "@sentry-internal/rrweb": "2.34.0",
     "@sentry-internal/rrweb-player": "2.34.0",
